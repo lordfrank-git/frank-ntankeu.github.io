@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frank NTANKEU | System & Network Administrator - IT AND NETWORK SUPPORT ENGINEER 📍 Outsourcing | Data Centers | Automation | Linux & Windows Server | Virtualization</title>
+  <style>
+    :root {
+      --primary: #0a2540; /* bleu institutionnel */
+      --secondary: #1f6feb; /* bleu tech */
+      --dark: #0b1220;
+      --light: #f5f7fb;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, #ffffff 0%, #f3f6ff 100%);
+    }
+    header {
+      background: radial-gradient(1200px 400px at 10% -10%, #e8efff 0%, transparent 60%),
+                  radial-gradient(1200px 400px at 90% -10%, #eef2ff 0%, transparent 60%),
+                  linear-gradient(180deg, #ffffff 0%, #f6f8ff 100%);
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 32px 20px; }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .brand { font-weight: 800; letter-spacing: .3px; color: var(--primary); }
+    .nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-weight: 500; }
+    .nav a:hover { color: var(--secondary); }
+
+    .hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: 32px; padding: 64px 0; }
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } }
+
+    .badge {
+      display: inline-block; background: #eef2ff; color: #3730a3; padding: 6px 10px;
+      border-radius: 999px; font-size: 12px; font-weight: 600; margin-bottom: 12px;
+    }
+    h1 { font-size: 44px; line-height: 1.1; margin: 10px 0 14px; color: var(--dark); }
+    h1 span { color: var(--secondary); }
+    .subtitle { font-size: 18px; color: var(--muted); max-width: 640px; }
+
+    .cta { margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      padding: 12px 18px; border-radius: 12px; border: 1px solid transparent; cursor: pointer;
+      font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+    }
+    .btn-primary { background: var(--secondary); color: #fff; box-shadow: 0 10px 30px rgba(31,111,235,.25); }
+    .btn-secondary { background: #fff; color: var(--secondary); border-color: #dbe3ff; }
+
+    .hero-card {
+      background: var(--card); border-radius: 20px; padding: 22px; border: 1px solid #e5e7eb;
+      box-shadow: 0 10px 40px rgba(2,6,23,.06);
+    }
+    .stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; }
+    .stat { background: #f8fafc; border-radius: 14px; padding: 14px; text-align: center; }
+    .stat strong { font-size: 22px; color: var(--primary); }
+    .stat span { display: block; font-size: 12px; color: var(--muted); }
+
+    section { padding: 56px 0; }
+    .section-title { font-size: 28px; color: var(--dark); margin-bottom: 18px; }
+
+    .grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; }
+    @media (max-width: 1100px) { .grid { grid-template-columns: repeat(2,1fr); } }
+    @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--card); border: 1px solid #e5e7eb; border-radius: 18px; padding: 18px;
+      box-shadow: 0 10px 30px rgba(2,6,23,.05);
+    }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    footer { border-top: 1px solid #e5e7eb; background: #fff; }
+    footer p { color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Frank Merlin NTANKEU NZEUKEU</div>
+      <nav>
+        <a href="#expertises">Expertises</a>
+        <a href="#projets">Projets</a>
+        <a href="#methodo">Méthodologie</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container hero">
+      <div>
+        <span class="badge">System & Network Administrator · IT AND NETWORK SUPPORT ENGINEER</span>
+        <h1>Architecte <span>Systèmes & Réseaux </span><br/>pour infrastructures critiques</h1>
+        <p class="subtitle">
+          11+ ans d’expérience dans la conception, la sécurisation et l’exploitation d’infrastructures IT
+          (Data Centers, Sécurité, Infogérance) pour organisations publiques et privées.
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact">Me contacter</a>
+          <a class="btn btn-secondary" href="#projets">Voir les projets</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="stats">
+          <div class="stat"><strong>11+</strong><span>Années d’expérience</span></div>
+          <div class="stat"><strong>Critique</strong><span>PCA · PRA · Sécurité</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">À propos</h2>
+      <div class="grid">
+        <div class="card" style="grid-column: span 2;">
+          <h3>Profil professionnel</h3>
+          <p>
+            Je suis <strong>Frank NTANKEU</strong>, Administrateur Systèmes & Réseaux,
+            avec plus de <strong>11 années d’expérience</strong> dans la conception, le déploiement et la sécurisation
+            d’infrastructures IT critiques. Mon parcours combine une forte expertise terrain
+            (réseaux, fibre optique, systèmes) et une vision stratégique orientée continuité de service
+            et performance opérationnelle.
+          </p>
+        </div>
+        <div class="card" style="grid-column: span 2;">
+          <h3>Rôle & responsabilités</h3>
+          <p>
+            En tant que <strong>Administrateur Systèmes & Réseaux</strong>, je conçois et supervise des architectures
+            On‑premise pour des PME, grandes entreprises et institutions publiques.
+            J’interviens de l’étude de l’existant jusqu’à la mise en production, avec une attention
+            particulière portée à la sécurité, à la documentation et au transfert de compétences.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Vision</h3>
+          <p>
+            Construire des systèmes fiables, sécurisés et évolutifs, capables de soutenir la croissance
+            des organisations tout en réduisant les risques opérationnels.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Valeur ajoutée</h3>
+          <p>
+            Une approche pragmatique, structurée et documentée, combinant expertise technique,
+            compréhension métier et accompagnement des décideurs.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="expertises">
+    <div class="container">
+      <h2 class="section-title">Expertises détaillées</h2>
+      <div class="grid">
+        <div class="card" style="grid-column: span 2;">
+          <h3> Infrastructures & Data Center</h3>
+          <p>
+            Conception et déploiement de Data Centers adaptés aux contraintes locales et institutionnelles :
+            dimensionnement des salles serveurs, choix des équipements (serveurs, stockage, réseau),
+            haute disponibilité, redondance électrique, climatisation, et intégration de solutions PCA/PRA.
+            Forte expérience sur des environnements critiques nécessitant disponibilité continue et
+            sécurité des données.
+          </p>
+        </div>
+        <div class="card" style="grid-column: span 2;">
+          <h3> Réseaux & Sécurité</h3>
+          <p>
+            Architecture et sécurisation de réseaux LAN, WAN et MAN. Mise en œuvre de VLAN, routage,
+            agrégation de liens (LACP), segmentation réseau,
+            contrôle des accès et supervision. Objectif constant : performance, résilience
+            et réduction de la surface d’attaque.
+          </p>
+        </div>
+        <div class="card" style="grid-column: span 2;">
+          <h3> Systèmes & Virtualisation</h3>
+          <p>
+            Administration avancée de systèmes Windows Server et Linux : Active Directory,
+            services d’infrastructure (DNS, DHCP, fichiers), messagerie, virtualisation,
+            et gestion du stockage NAS/SAN. Mise en place de standards d’exploitation,
+            de sauvegarde et de maintenance pour garantir la stabilité des plateformes.
+          </p>
+        </div>
+        <div class="card" style="grid-column: span 2;">
+          <h3> Automatisation</h3>
+          <p>
+            Déploiement automatisé
+            des ressources via Terraform, intégration On-prem, stratégies de sauvegarde
+            et reprise après sinistre. Approche orientée optimisation des coûts, sécurité
+            et évolutivité des environnements.
+          </p>
+        </div>
+        <div class="card">
+          <h3> VoIP & Services IT</h3>
+          <p>
+            Études de faisabilité, conception et déploiement de solutions de téléphonie IP,
+            intégrées aux infrastructures existantes, avec prise en compte de la QoS,
+            de la sécurité et de la continuité de service.
+          </p>
+        </div>
+        <div class="card">
+          <h3> Automatisation & Scripts</h3>
+          <p>
+            Développement de scripts PowerShell, Bash et Python pour automatiser les tâches
+            d’administration, fiabiliser les déploiements et réduire les erreurs humaines.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets">
+    <div class="container">
+      <h2 class="section-title">Projets clés</h2>
+      <div class="grid">
+        <div class="card" style="grid-column: span 2;">
+          <h3> Data Center institutionnel – Organisme public</h3>
+          <p>
+            Conception complète d’un Data Center pour un organisme de prévoyance sociale :
+            analyse des besoins, architecture serveurs et stockage, segmentation réseau,
+            sécurité des données sensibles et mise en place d’un plan de continuité d’activité (PCA/PRA).
+            Le projet inclut la documentation technique détaillée et l’accompagnement des équipes locales.
+          </p>
+        </div>
+        <div class="card" style="grid-column: span 2;">
+          <h3> Infogérance & sécurisation des PME</h3>
+          <p>
+            Mise en place et structuration d’offres d’infogérance pour des entreprises opérant
+            exclusivement en On‑premise, sans politique de sauvegarde ni redondance.
+            Déploiement de solutions de sauvegarde, supervision, sécurisation des accès
+            et amélioration de la disponibilité des services.
+          </p>
+        </div>
+       <!--  <div class="card" style="grid-column: span 2;">
+          <h3>☁ Déploiements Cloud Hybrides (AWS & Azure)</h3>
+          <p>
+            Conception et déploiement d’architectures hybrides combinant infrastructures locales
+            et Cloud public. Automatisation des ressources via Terraform, interconnexion sécurisée,
+            optimisation des coûts et mise en place de stratégies de sauvegarde et de reprise après sinistre.
+          </p>
+        </div> -->
+        <div class="card">
+          <h3> Services systèmes critiques</h3>
+          <p>
+            Déploiement et administration de services critiques : Active Directory,
+            serveurs de fichiers, messagerie avec procédures d’exploitation,
+            sauvegarde et maintenance.
+          </p>
+        </div>
+        <div class="card">
+          <h3> Téléphonie sur IP (VoIP)</h3>
+          <p>
+            Étude, conception et déploiement de solutions VoIP professionnelles,
+            intégrées aux réseaux existants avec prise en compte de la QoS,
+            de la sécurité et de la haute disponibilité.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="methodo">
+    <div class="container">
+      <h2 class="section-title">Méthodologie & approche</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>1️ Analyse & diagnostic</h3>
+          <p>
+            Analyse approfondie de l’existant : infrastructures, processus, risques,
+            contraintes métiers et réglementaires. Cette phase permet d’identifier
+            les points de défaillance, les priorités et les opportunités d’optimisation.
+          </p>
+        </div>
+        <div class="card">
+          <h3>2️ Architecture & conception</h3>
+          <p>
+            Conception d’architectures robustes, sécurisées et évolutives.
+            Les choix technologiques sont justifiés, documentés et alignés
+            avec les objectifs métiers, les budgets et les contraintes opérationnelles.
+          </p>
+        </div>
+        <div class="card">
+          <h3>3️ Sécurité & continuité</h3>
+          <p>
+            Intégration systématique de la sécurité dès la conception :
+            segmentation réseau, contrôle des accès, sauvegarde,
+            plans de continuité et de reprise après sinistre (PCA/PRA).
+          </p>
+        </div>
+        <div class="card">
+          <h3>4️ Mise en œuvre & automatisation</h3>
+          <p>
+            Déploiement contrôlé des solutions avec automatisation lorsque possible
+            (scripts, Infrastructure as Code). Tests fonctionnels et de résilience
+            avant mise en production.
+          </p>
+        </div>
+        <div class="card">
+          <h3>5️ Documentation & transfert</h3>
+          <p>
+            Rédaction de documentations claires et exploitables :
+            architectures, procédures, plans d’exploitation.
+            Formation et accompagnement des équipes techniques locales.
+          </p>
+        </div>
+        <div class="card">
+          <h3>6️ Suivi & amélioration continue</h3>
+          <p>
+            Suivi post-déploiement, supervision, audits réguliers
+            et recommandations d’amélioration afin de garantir
+            la pérennité et l’évolution des infrastructures.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact & disponibilité</h2>
+      <div class="grid">
+        <div class="card" style="grid-column: span 2;">
+          <h3>Disponibilité professionnelle</h3>
+          <p>
+            J’interviens en tant que <strong>Administrateur Systèmes & Réseaux, Architecte IT ou Consultant senior</strong>
+            sur des projets d’infrastructures, de sécurité, de transformation numérique
+            et de continuité de service. Ouvert aux missions ponctuelles, longues durées
+            et partenariats techniques structurants.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Zone d’intervention</h3>
+          <p>
+            Afrique centrale et internationale.<br/>
+            Interventions à distance ou sur site selon la nature du projet.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Collaboration</h3>
+          <p>
+            Institutions publiques, grandes entreprises, PME,
+            intégrateurs, cabinets de conseil et partenaires technologiques.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 · Frank NTANKEU —  Architecte Systèmes, Réseaux</p>
+    </div>
+  </footer>
+</body>
+</html>
